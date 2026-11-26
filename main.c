@@ -1127,10 +1127,6 @@ void apresentar_inimigo(const char *nome_inimigo, int numero, int total) {
         escrever_lento("Voce escuta passos rapidos e um rosnado...\n", 35);
         escrever_lento("Um GOBLIN aparece diante de voce, pronto para atacar!\n", 35);
     }
-    else if (strcmp(nome_inimigo, "Zumbi") == 0) {
-        escrever_lento("Um cheiro forte toma conta do ambiente...\n", 35);
-        escrever_lento("Um ZUMBI se arrasta lentamente em sua direcao!\n", 35);
-    }
     else if (strcmp(nome_inimigo, "Boss") == 0) {
         escrever_lento("O chao comeca a tremer e uma presenca ameacadora se aproxima...\n", 40);
         escrever_lento("O BOSS DA MASMORRA esta diante de voce!\n", 50);
